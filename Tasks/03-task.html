@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 03</title>
+    <style>
+        div 
+        {
+            display: inline-block;
+            width: 100px;
+            height: 100px;
+            background-color: rgb(255, 135, 135);
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div id="div1"></div>
+    <div id="div2"></div>
+    <div id="div3"></div>
+
+    <script>
+
+        div1 = document.querySelector("#div1");
+        div2 = document.querySelector("#div2");
+        div3 = document.querySelector("#div3");
+
+        document.addEventListener("keydown", (event) =>
+        {
+            if(event.key === "1")
+            {
+                div1.style.border = "5px solid red"
+            }
+            else if(event.key === "2")
+            {
+                div2.style.border = "5px solid red"
+            }
+            else if(event.key === "3")
+            {
+                div3.style.border = "5px solid red"
+            }
+            else if(event.ctrlKey && (event.key === "a" || event.key === "A"))
+            {
+                div1.style.border = "5px solid red"
+                div2.style.border = "5px solid red"
+                div3.style.border = "5px solid red"
+            }
+        });
+
+    </script>
+</body>
+
+</html>

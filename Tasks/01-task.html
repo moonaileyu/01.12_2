@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 01</title>
+    <style>
+        #colorOutput 
+        {
+            width: 100px;
+            height: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div id="colorOutput"></div>
+
+    <script>
+
+        let color = document.querySelector("#colorOutput");
+
+        document.addEventListener("keydown", (event) =>
+        {
+            if(event.key === "g" || event.key === "G")
+            {
+                color.style.backgroundColor = "green";
+            }
+
+            else if(event.key === "r" || event.key === "R")
+            {
+                color.style.backgroundColor = "red";
+            }
+
+            else if(event.key === "b" || event.key === "B")
+            {
+                color.style.backgroundColor = "blue";
+            }
+        });
+        
+    </script>
+</body>
+
+</html>
