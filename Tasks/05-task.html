@@ -37,18 +37,11 @@
 </head>
 
 <body>
-    <ul id="userList">
 
-    </ul>
-
+    <ul id="userList"></ul>
     <div id="output"></div>
+
     <script>
-        /*
-        Задание:
-        Доработайте сценарий.
-        Сделайте так, чтобы при наведении на имя пользователя в списке, в div#output отображались 
-        возраст (age), баланс (balance), компания (company) и email данного пользователя
-        */
 
         let users = [
             {
@@ -164,7 +157,20 @@
             li.dataset.userNumber = index;
             uslerList.append(li);
         }
-        
+
+        function mouseEnterHandler(event) 
+        {
+            let userIndex = event.target.dataset.userNumber;
+            let user = users[userIndex];
+
+            let output = document.querySelector("#output");
+            output.innerHTML = 
+                `<p><b>Age:</b> ${user.age}</p>
+                <p><b>Balance:</b> ${user.balance}</p>
+                <p><b>Company:</b> ${user.company}</p>
+                <p><b>Email:</b> ${user.email}</p>`;
+        }
+            
     </script>
 </body>
 
